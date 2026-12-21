@@ -9,6 +9,39 @@ Situação: você está falando pelo celular, mas tem o **GTA San Andreas de PC*
 > para o celular. No celular não dá para rodar esse build (as ferramentas de
 > recompilação são programas de PC x86_64).
 
+## Seu caso: o jogo baixado está em um .zip no celular
+
+Faça isto primeiro, com calma:
+
+1. Abra o app **Arquivos** (ou Gerenciador de arquivos) do celular e entre em
+   **Download**.
+2. Ache o arquivo `.zip` que você baixou e toque nele. Se o celular pedir um
+   aplicativo, escolha **Extrair** — se não tiver essa opção, use o
+   **ZArchiver** (grátis na Play Store).
+3. Escolha **extrair para esta pasta (Download)** e espere terminar. O jogo é
+   grande: precisa de espaço para o .zip **e** para a pasta extraída.
+   Não apague o .zip ainda.
+4. Abra a pasta extraída e confira se você enxerga **os três juntos, na mesma
+   pasta**: `gta_sa.exe`, a pasta `data` e a pasta `models` (e também
+   `audio`). A estrutura certa é:
+
+   ```
+   Download/GTA San Andreas/gta_sa.exe
+   Download/GTA San Andreas/data/...
+   Download/GTA San Andreas/models/...
+   ```
+
+   Se dentro do zip tiver outra pasta no meio (ex.: `Download/GTA/GTA/gta_sa.exe`),
+   também funciona — anote esse caminho, é nele que o exe está.
+
+5. Se só tiver o `gta_sa.exe` sozinho, sem as pastas `data`/`models`/`audio`,
+   o zip está incompleto: o jogo não roda assim, precisa da pasta completa.
+
+Não envie esse zip para mim nem para o GitHub — ele fica no seu celular.
+Depois de extrair, você tem duas opções: jogar agora pelo **Caminho B**
+(Winlator, abre a pasta em `D:` → `gta_sa.exe`) ou levar a pasta extraída
+para o PC e gerar o APK nativo pelo **Caminho A**.
+
 ## Caminho A — APK nativo de verdade (precisa ligar o PC)
 
 Este é o caminho do port nativo/recompilação que você pediu. É uma vez só:
