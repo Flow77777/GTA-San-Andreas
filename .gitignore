@@ -47,7 +47,6 @@ cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
 
@@ -66,3 +65,15 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# --- Port nativo GTA SA (este projeto) ---
+# APK pessoal derivado da cópia do jogo do usuário: nunca commitar/publicar
+*.apk
+out/
+# clone local do upstream de recompilação e pasta local do jogo
+.cache/upstream/
+"GTA San Andreas/"
+GTA-SA-PC/
+
+__pycache__/
+*.pyc
