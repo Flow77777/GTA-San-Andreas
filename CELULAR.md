@@ -40,6 +40,10 @@ Faça isto primeiro, com calma:
 Não envie esse zip para mim nem para o GitHub — ele fica no seu celular.
 Mesmo se o zip chegasse aqui, este ambiente não tem Android SDK/NDK para
 recompilar o jogo, e o Winlator roda **no seu celular**, onde o zip já está.
+No GitHub também não resolve: o jogo zipado tem vários GB, muito acima do
+limite de arquivo que o GitHub aceita (push: máx. 100 MB por arquivo), e o
+repositório ficaria público distribuindo a cópia completa do jogo — risco
+de o GitHub apagar o repo. Por isso `*.zip` também está no `.gitignore`.
 Depois de extrair, você tem duas opções: jogar agora pelo **Caminho B**
 (Winlator, abre a pasta em `D:` → `gta_sa.exe`) ou levar a pasta extraída
 para o PC e gerar o APK nativo pelo **Caminho A**.
