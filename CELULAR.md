@@ -1,0 +1,63 @@
+# Você está no celular e tem o jogo de PC — o que fazer
+
+Situação: você está falando pelo celular, mas tem o **GTA San Andreas de PC**
+(a pasta com `gta_sa.exe`). Tem dois caminhos. Leia o aviso primeiro:
+
+> ⚠️ Daqui eu **não consigo acessar os arquivos do seu celular nem do seu PC**.
+> Nada que está no seu telefone vem sozinho para cá. O APK nativo precisa ser
+> gerado **num computador**, a partir da sua pasta do jogo, e depois copiado
+> para o celular. No celular não dá para rodar esse build (as ferramentas de
+> recompilação são programas de PC x86_64).
+
+## Caminho A — APK nativo de verdade (precisa ligar o PC)
+
+Este é o caminho do port nativo/recompilação que você pediu. É uma vez só:
+
+1. No **PC**, baixe este repositório (o código pode ir para o GitHub; o **APK
+   não vai** — ele fica só no seu PC, na pasta `meu-apk/`).
+2. Tenha a pasta completa do jogo de PC do seu lado, por exemplo
+   `C:\Games\GTA San Andreas\` com `gta_sa.exe`, `models\`, `data\`, `audio\`...
+   (a recompilação exige a versão **1.0 US**; o `sa-verify` confere isso).
+3. Instale no PC: Android Studio (de graça, página oficial) com
+   **SDK 34 + NDK 29.0.14206865**, além de Git, CMake, Ninja e Clang/LLVM 23.
+   No Windows, use o **WSL2 Ubuntu**.
+4. Rode no PC:
+   - Windows (PowerShell): `.\scripts\build-apk.ps1 "C:\Games\GTA San Andreas"`
+   - Linux/WSL: `./scripts/build-apk.sh "/caminho/GTA San Andreas" --instalar`
+5. O jogo é recompilado (~10 min) e o arquivo aparece em
+   **`meu-apk/GTASanAndreas-Android-pessoal.apk`**.
+6. Passe esse arquivo para o celular (cabo USB transferindo arquivos, por
+   exemplo — nada de GitHub) e instale-o tocando no arquivo.
+
+## Caminho B — só no celular, agora (emulação, NÃO é o port nativo)
+
+Se você não puder usar o PC agora, dá para jogar **a sua cópia de PC** no
+celular com o **Winlator**: ele simula um Windows dentro do Android
+(Wine + Box64) e roda o `gta_sa.exe` x86 de verdade. Não é recompilação —
+é emulação, o desempenho varia conforme o celular.
+
+1. Baixe o Winlator **só da página oficial no GitHub**
+   (`github.com/brunodev85/winlator-app`, aba *Releases*) e instale o APK.
+   Desconfie de cópias de outros sites com o mesmo nome.
+2. Copie a **sua pasta completa do GTA de PC** para a pasta `Download` do
+   celular (o Winlator enxerga `Download` como unidade `D:`).
+3. No Winlator, crie um container (tela 1280×720 para começar) e escolha o
+   driver gráfico certo do seu celular: **Turnip** para Snapdragon/Adreno,
+   **Vortek** para Mali (MediaTek/Exynos).
+4. Abra o gerenciador de arquivos do Winlator, entre em `D:` → sua pasta do
+   GTA e rode o **`gta_sa.exe`**.
+5. Ajuste os controles na tela ou ligue um controle Bluetooth/gamepad.
+
+Aviso honesto: jogo Direct3D 9 antigo pode travar em alguns celulares novos.
+Se travar na tela de carregamento, tente outro driver gráfico/wrapper
+(WineD3D) e outra resolução — mas desempenho não é garantido em todo aparelho.
+
+## Resumo rápido
+
+| | Precisa do PC? | O que é |
+|---|---|---|
+| **A — recompilação nativa** | Sim, uma vez (build) | APK com o código do PC recompilado para ARM64, sem emulador |
+| **B — Winlator** | Não | Emulação do Windows no celular rodando o seu exe de PC |
+
+Se a ideia é o APK nativo definitivo, o caminho é o **A**: ligar o PC,
+apontar o script para a sua pasta do jogo e pegar o arquivo em `meu-apk/`.

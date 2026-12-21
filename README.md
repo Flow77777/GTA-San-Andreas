@@ -26,6 +26,10 @@ sua pasta do jogo (gta_sa.exe 1.0 US + models/, data/, audio/...)
 > Sem a sua pasta do jogo o `sa-verify` recusa qualquer exe que não seja o
 > 1.0 US exato. Detalhes e pesquisa completa em
 > [`docs/PORT-NATIVO.md`](docs/PORT-NATIVO.md).
+>
+> 📱 **Está no celular e tem o jogo de PC?** Comece por
+> [`CELULAR.md`](CELULAR.md) — o que dá para fazer só no celular agora
+> (Winlator) e o que precisa do PC ligado (recompilação/APK nativo).
 
 O motor de recompilação é o projeto open source
 [GTA-San-Androidas](https://github.com/JesusOkay/GTA-San-Androidas)
