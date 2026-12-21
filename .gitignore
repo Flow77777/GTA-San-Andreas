@@ -69,6 +69,8 @@ Testing/
 # --- Port nativo GTA SA (este projeto) ---
 # APK pessoal derivado da cópia do jogo do usuário: nunca commitar/publicar
 *.apk
+# zip da cópia local do jogo (ex.: baixado no celular): nunca commitar/publicar
+*.zip
 out/
 /meu-apk/
 # clone local do upstream de recompilação e pasta local do jogo

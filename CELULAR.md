@@ -38,6 +38,8 @@ Faça isto primeiro, com calma:
    o zip está incompleto: o jogo não roda assim, precisa da pasta completa.
 
 Não envie esse zip para mim nem para o GitHub — ele fica no seu celular.
+Mesmo se o zip chegasse aqui, este ambiente não tem Android SDK/NDK para
+recompilar o jogo, e o Winlator roda **no seu celular**, onde o zip já está.
 Depois de extrair, você tem duas opções: jogar agora pelo **Caminho B**
 (Winlator, abre a pasta em `D:` → `gta_sa.exe`) ou levar a pasta extraída
 para o PC e gerar o APK nativo pelo **Caminho A**.
