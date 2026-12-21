@@ -107,10 +107,19 @@ ARGS=("$PASTA_JOGO")
 
 APK="$UPSTREAM_DIR/out/android-game/GTASanAndroidas-personal.apk"
 [[ -f "$APK" ]] || falha "O upstream terminou sem gerar o APK esperado em $APK — veja a saída acima."
+
+# Destino final pedido: arquivo APK local, NUNCA no GitHub.
+# meu-apk/ está no .gitignore — o .apk fica só neste computador/workspace.
+APK_LOCAL_DIR="$RAIZ_REPO/meu-apk"
+APK_LOCAL="$APK_LOCAL_DIR/GTASanAndreas-Android-pessoal.apk"
+mkdir -p "$APK_LOCAL_DIR"
+cp "$APK" "$APK_LOCAL"
+
 echo
-echo "APK GERADO: $APK"
+echo "APK GERADO (só local, NÃO vai para o GitHub): $APK_LOCAL"
+ls -lh "$APK_LOCAL"
 echo "Esse APK deriva da sua cópia do jogo (código recompilado + seus arquivos)."
-echo "Guarde para uso pessoal. Não publique, não faça commit dele."
+echo "Guarde só para uso pessoal, neste aparelho. Não publique, não faça commit dele."
 
 if [[ "$INSTALAR" == "1" ]]; then
     echo

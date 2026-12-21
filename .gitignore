@@ -70,6 +70,7 @@ Testing/
 # APK pessoal derivado da cópia do jogo do usuário: nunca commitar/publicar
 *.apk
 out/
+/meu-apk/
 # clone local do upstream de recompilação e pasta local do jogo
 .cache/upstream/
 "GTA San Andreas/"

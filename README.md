@@ -58,8 +58,12 @@ python3 scripts/verificar-pasta-do-jogo.py "/caminho/para/GTA San Andreas"
 ```bash
 chmod +x scripts/build-apk.sh
 ./scripts/build-apk.sh "/caminho/para/GTA San Andreas"
-# ⇒ .cache/upstream/GTA-San-Androidas/out/android-game/GTASanAndroidas-personal.apk
+# ⇒ meu-apk/GTASanAndreas-Android-pessoal.apk   (arquivo local, NÃO vai para o GitHub)
 ```
+
+O APK final fica em **`meu-apk/`**, pasta local/ignorada pelo git: é daí que
+você baixa/transfere o arquivo para o celular. Ele **nunca** é commitado nem
+publicado — o GitHub recebe só os scripts/docs deste pipeline, nenhum `.apk`.
 
 No Windows (PowerShell, com WSL2 Ubuntu instalado):
 
@@ -72,7 +76,7 @@ No Windows (PowerShell, com WSL2 Ubuntu instalado):
 ```bash
 ./scripts/build-apk.sh "/caminho/para/GTA San Andreas" --instalar
 # ou, manualmente:
-adb install -r --no-incremental .cache/upstream/GTA-San-Androidas/out/android-game/GTASanAndroidas-personal.apk
+adb install -r --no-incremental meu-apk/GTASanAndreas-Android-pessoal.apk
 .cache/upstream/GTA-San-Androidas/tools/android/import-game.sh "/caminho/para/GTA San Andreas"
 ```
 
